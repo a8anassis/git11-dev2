@@ -1,3 +1,5 @@
+package gr.aueb.cf;
+
 public class Calculator2 {
 
   public int mod(int a, int b) {
