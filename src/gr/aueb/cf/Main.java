@@ -9,16 +9,20 @@ public class Main {
         int a = 10;
         int b = 20;
         int sum = 0;
+        int total = 0;
         int divResult = 0;
         int sub = 0;
+        Calculator calc = new Calculator();
 
         sum = add(a, b);
         divResult = div(a, b);
         sub = sub(a, b);
+        total = calc.multiply(sum, divResult);
 
         System.out.println("Το αποτέλεσμα είναι: " + sum);
         System.out.println("Το αποτέλεσμα της διαίρεσης είναι: " + divResult);
         System.out.println("Το αποτέλεσμα της αφαίρεσης είναι: " + sub);
+        System.out.println("Το αποτέλεσμα του πολλαπλασιασμού είναι: " + total);
     }
 
     public static int add(int a, int b) {
