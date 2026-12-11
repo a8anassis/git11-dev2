@@ -13,6 +13,7 @@ public class Main {
         int divResult = 0;
         int sub = 0;
         Calculator calc = new Calculator();
+        int sum_total = 0;
 
         sum = add(a, b);
         divResult = div(a, b);
