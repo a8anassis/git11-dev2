@@ -42,4 +42,8 @@ public class Main {
         if (b == 0) return 0;
         return a % b;
     }
+
+    public String sayHello(String name) {
+        return "Hello " + name;
+    }
 }
